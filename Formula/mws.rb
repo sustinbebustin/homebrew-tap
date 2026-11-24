@@ -5,23 +5,23 @@
 class Mws < Formula
   desc "Manage meta workspaces around independent native git repos"
   homepage "https://github.com/sustinbebustin/mws"
-  version "0.9.0"
+  version "0.9.1"
   license "MIT"
 
   depends_on "git"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/sustinbebustin/mws/releases/download/v0.9.0/mws_0.9.0_darwin_amd64.tar.gz"
-      sha256 "54076c04afa266951e71796f86011070bd901649afd2810396d0ee02af30b8c4"
+      url "https://github.com/sustinbebustin/mws/releases/download/v0.9.1/mws_0.9.1_darwin_amd64.tar.gz"
+      sha256 "b37378537c4578a10eab59ba2a8fb954533a6bacbb5e3d48d40653948129fd53"
 
       define_method(:install) do
         bin.install "mws"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/sustinbebustin/mws/releases/download/v0.9.0/mws_0.9.0_darwin_arm64.tar.gz"
-      sha256 "5f63daee63ce79a53f8ab6c8978a9ce8b283b35c4754a36f077d40f944c2351c"
+      url "https://github.com/sustinbebustin/mws/releases/download/v0.9.1/mws_0.9.1_darwin_arm64.tar.gz"
+      sha256 "65eac080eefa0f23c10df93a1349f1dd6532830df8c426defe55576e9ab2f604"
 
       define_method(:install) do
         bin.install "mws"
@@ -31,15 +31,15 @@ class Mws < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/sustinbebustin/mws/releases/download/v0.9.0/mws_0.9.0_linux_amd64.tar.gz"
-      sha256 "f94cb475e5f86dddb30b80bb8808002abdd8e2a7553014e1770c74d6ba99fd83"
+      url "https://github.com/sustinbebustin/mws/releases/download/v0.9.1/mws_0.9.1_linux_amd64.tar.gz"
+      sha256 "e84147d7f45880b5e5ef630ae4aaaf11ada3cad057aadc608e31559951fa123b"
       define_method(:install) do
         bin.install "mws"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/sustinbebustin/mws/releases/download/v0.9.0/mws_0.9.0_linux_arm64.tar.gz"
-      sha256 "41ef37f2518ff859a3206dbfe1e838b50f6c21a9eaeffb7fe54aee5fb96e3f07"
+      url "https://github.com/sustinbebustin/mws/releases/download/v0.9.1/mws_0.9.1_linux_arm64.tar.gz"
+      sha256 "02b841a86d9346090a742ad43e009a44789bcfe481378ca1ae078a853f1b03c4"
       define_method(:install) do
         bin.install "mws"
       end

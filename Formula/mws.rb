@@ -5,23 +5,23 @@
 class Mws < Formula
   desc "Manage meta workspaces around independent native git repos"
   homepage "https://github.com/sustinbebustin/mws"
-  version "0.10.1"
+  version "0.10.2"
   license "MIT"
 
   depends_on "git"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/sustinbebustin/mws/releases/download/v0.10.1/mws_0.10.1_darwin_amd64.tar.gz"
-      sha256 "ea99cff6bceff0cb7e3e16efd47bbb46234ceded2c49ff55e4402302da25419e"
+      url "https://github.com/sustinbebustin/mws/releases/download/v0.10.2/mws_0.10.2_darwin_amd64.tar.gz"
+      sha256 "1ad98bc765061c337c88cf2daa1aae27bfbafdc36b88992b5b2ac1f0cf2024e7"
 
       define_method(:install) do
         bin.install "mws"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/sustinbebustin/mws/releases/download/v0.10.1/mws_0.10.1_darwin_arm64.tar.gz"
-      sha256 "1e918baa0f350e6ab943911e5059e0be80d32595cc7b331e4a36be281ac032b2"
+      url "https://github.com/sustinbebustin/mws/releases/download/v0.10.2/mws_0.10.2_darwin_arm64.tar.gz"
+      sha256 "7bc6fd58e0b6d26a27608b436c368838f4f3ab5d24a8255c1640b125c06856b2"
 
       define_method(:install) do
         bin.install "mws"
@@ -31,15 +31,15 @@ class Mws < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/sustinbebustin/mws/releases/download/v0.10.1/mws_0.10.1_linux_amd64.tar.gz"
-      sha256 "36d09eb2e1456ece58b506509ceee434acdc64c6b331d338a65bb96018635543"
+      url "https://github.com/sustinbebustin/mws/releases/download/v0.10.2/mws_0.10.2_linux_amd64.tar.gz"
+      sha256 "f65926d4c8f59d97aaa57c6daefe56873ad6d34d20f00f84f460e94aca0b3477"
       define_method(:install) do
         bin.install "mws"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/sustinbebustin/mws/releases/download/v0.10.1/mws_0.10.1_linux_arm64.tar.gz"
-      sha256 "4ecefeb1a9cc67890c80d2388ee6c7755af15692ca5af231cb6e688caf54cc36"
+      url "https://github.com/sustinbebustin/mws/releases/download/v0.10.2/mws_0.10.2_linux_arm64.tar.gz"
+      sha256 "2ac8f0f43f6b1a9744934ea09e7de5ff7ae6ddf9282fe67356e764e71742eae9"
       define_method(:install) do
         bin.install "mws"
       end
@@ -47,7 +47,7 @@ class Mws < Formula
   end
 
   def caveats
-    <<~EOS
+    <<~'EOS'
       To cd into a working copy after `mws clone` or `mws restore`, run:
         mws shell-init --install
     EOS
